@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Konditsioner",
+    "description": "Tejamkor va kuchli konditsioner",
+    "price": 4500000,
+    "image": "https://castore.uz/upload/iblock/f15/1zhi3a5hz8srt2onx9yngrqb3injh1rs/konditsioner-samsung-ar12txhqasinua-1.jpg",
+    "categoryId": 1
+  },
+  {
+    "id": 2,
+    "name": "LG Kir yuvish mashinasi",
+    "description": "Avtomatik kir yuvish mashinasi",
+    "price": 3800000,
+    "image": "https://www.sodda.uz/storage/products/Oywx9Q0LiEVe5m49PzDiqf3NzM5s1qTbUuUP7YqG.webp",
+    "categoryId": 2
+  },
+  {
+    "id": 3,
+    "name": "Bosch Chang yutgich",
+    "description": "Kuchli va jim ishlaydigan chang yutgich",
+    "price": 1800000,
+    "image": "https://sodda.uz/storage/products/W9nTDSkkN93bdruyQS8zFZjtgv44EQbNDVleqsfu.webp",
+    "categoryId": 3
+  },
+  {
+    "id": 4,
+    "name": "Artel Konditsioner",
+    "description": "Yuqori samarali sovutish tizimi",
+    "price": 4200000,
+    "image": "https://tezz.uz/uploads/images/product/553/thumbs/202255_3-10501050.jpg",
+    "categoryId": 1
+  },
+  {
+    "id": 5,
+    "name": "Samsung Kir yuvish mashinasi",
+    "description": "Aqlli boshqaruvli kir yuvish mashinasi",
+    "price": 4000000,
+    "image": "https://sodda.uz/storage/products/mcG6ox9MA9JVnmzbRvycT7lPYwQHQ0yitcfW25ml.webp",
+    "categoryId": 2
+  },
+  {
+    "id": 6,
+    "name": "Philips Chang yutgich",
+    "description": "Yuqori quvvatli chang yutgich",
+    "price": 2000000,
+    "image": "https://olcha.uz/image/600x600/products/2022-09-12/pylesos-philips-fc9570-powerpro-active-117943-0.jpeg",
+    "categoryId": 3
+  },
+  {
+    "id": 7,
+    "name": "Gree Konditsioner",
+    "description": "Energiya tejovchi konditsioner",
+    "price": 4700000,
+    "image": "https://sodda.uz/storage/products/rMHsiMu29jIRuyBjD6sBJMJDU9wC3DWR1QfTADXz.webp",
+    "categoryId": 1
+  },
+  {
+    "id": 8,
+    "name": "Beko Kir yuvish mashinasi",
+    "description": "Kompakt va ishonchli kir yuvish mashinasi",
+    "price": 3600000,
+    "image": "https://sodda.uz/storage/products/wCvktHFeSuL4Ozgt7nUVEoG5uytRLb0fkQa2i69O.webp",
+    "categoryId": 2
+  },
+  {
+    "id": 9,
+    "name": "Dyson Chang yutgich",
+    "description": "Simsiz va kuchli chang yutgich",
+    "price": 2500000,
+    "image": "https://castore.uz/upload/iblock/a30/3pryi0wbiaijohz1u915hloefh69ip02/pylesos-dyson-sv25-v8-absolute-purple-black.jpg",
+    "categoryId": 3
+  }
+]
